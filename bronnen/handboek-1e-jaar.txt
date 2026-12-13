@@ -133,6 +133,34 @@ le beau-frère | de stiefbroer, de schoonbroer | Mon beau-frère est le fils de 
 la demi-sœur | de halfzus | Ma demi-sœur est la fille de mon père et ma belle-mère.
 le demi-frère | de halfbroer | Mon demi-frère est le fils de ma mère et mon beau-père.
 
+## hb1-vetements | Les vêtements | 1e middelbaar
+le vêtement | het kledingstuk | Je mets mes vêtements dans l'armoire.
+le teeshirt | het T-shirt | J'aime ce teeshirt jaune!
+la chemise | het hemd | Cet homme porte une chemise à carreaux.
+la blouse | de bloes | Cette dame porte une blouse à fleurs.
+le top | het topje | En été, elle porte souvent des tops.
+le polo | de polo | Mon père aime les polos.
+le pull | de trui, de pull | J'achète ce pull parce qu'il est doux.
+le sweat à capuche | de hoody | Mon frère porte toujours des sweats à capuche noirs.
+la veste | het jasje | Cette veste est très chic.
+le manteau | de jas, de mantel | Quand il fait froid, je porte mon manteau.
+le pantalon | de broek | Ma petite sœur aime les pantalons roses.
+le jean | de jeans, de jeansbroek | Aujourd'hui il porte un teeshirt et un jean.
+le short | de short | Quand il fait chaud, je porte un short.
+la jupe | de rok | Cette jupe à fleurs va bien avec ce top vert.
+la robe | de jurk, het kleedje | Ce modèle porte une robe à pois et des ballerines.
+la salopette | de salopette, de tuinbroek | Qu'est-ce que tu penses de cette salopette?
+le costume | het kostuum | Mon oncle porte un costume pour son travail.
+le pyjama | de pyjama | J'aime déjeuner dans mon pyjama.
+la robe de nuit | het slaapkleed, het nachthemd | Cette robe de nuit à fleurs est très belle.
+le caleçon | de onderbroek (voor mannen) | Mon petit frère a un caleçon à pois.
+la culotte | het slipje (voor vrouwen) | Toutes mes culottes sont blanches.
+le soutien-gorge | de bh | Ce magasin vend seulement des soutiens-gorge.
+les chaussettes (f.) | de sokken | Mes chaussettes favorites sont des chaussettes à pois.
+les collants (m.) | de panty | Quand je porte une robe, je mets aussi des collants.
+le maillot de bain | de zwembroek, het badpak | Tu vas à la mer? N'oublie pas ton maillot de bain!
+le bikini | de bikini | Regarde mon nouveau bikini à rayures.
+
 ## hb1-accessoires | Les accessoires | 1e middelbaar
 l'accessoire (m.) | het accessoire | Les accessoires sont très importants pour la tenue.
 le sac à main | de handtas | Je mets mon portefeuille dans le sac à main.
@@ -182,3 +210,26 @@ en or | gouden, van goud | C'est une bague en or.
 en argent | zilveren, van zilver | Ce bracelet en argent est très beau.
 en plastique | plastic, van plastic | Ma petite sœur porte un bracelet en plastique.
 en dentelle | kanten, van kant | J'aime les robes en dentelle. C'est très romantique!
+
+## hb1-adjectifs | Quelques adjectifs fréquents | 1e middelbaar
+branché(e) | in de mode, trendy | Cette tenue est très branchée!
+grand, grande | groot | C'est un grand magasin.
+riche | rijk | Cet homme riche a une grande maison.
+jaune | geel | Tu as une ceinture jaune au judo?
+rouge | rood | Cette jupe rouge est fantastique!
+créatif, créative | creatief | Cette fille est très créative: elle joue du piano et elle danse.
+sportif, sportive | sportief | Ce garçon aime le style sportif.
+agressif, agressive | agressief | Quand il n'est pas content, il devient parfois agressif.
+heureux, heureuse | gelukkig | Elle est très heureuse avec son nouveau pantalon.
+ennuyeux, ennuyeuse | vervelend, saai | Je n'aime pas ce cours, il est ennuyeux.
+curieux, curieuse | nieuwsgierig | Cette fille veut absolument connaitre la surprise, elle est très curieuse.
+cher, chère | duur | Cette robe est belle, mais elle est trop chère.
+étranger, étrangère | buitenlands, vreemd | Le français est une langue étrangère.
+premier, première | eerste | Je porte des chaussures à talons pour la première fois.
+blanc, blanche | wit | Cette fille porte une robe blanche à sa fête de mariage.
+bon, bonne | goed, lekker | C'est une bonne idée!
+long, longue | lang | Cette longue jupe va bien avec cette blouse.
+nouveau, nouvelle | nieuw | Mon frère achète un nouveau sweat à capuche.
+beau, belle | mooi | Selon moi, cette blouse est très belle.
+vieux, vieille | oud | Ma grand-mère a une vieille armoire dans la maison.
+gros, grosse | dik | Je te donne une grosse bise.
